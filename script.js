@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
         "an AI & Machine Learning Engineer",
         "an Entry-Level Software Engineer",
         "a Data Analyst",
-        "a Full-Stack Developer"
+        "a Python & Web Developer"
     ];
     let roleIndex = 0;
     let charIndex = 0;
