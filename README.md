@@ -14,7 +14,7 @@ A dark-themed, responsive developer portfolio website showcasing projects, educa
 
 - **Hero Section:** Introduction with typing animation, starfield particle canvas, custom cursor, social links, and direct resume download.
 - **About Me:** Academic background, career goals, summary stats, and core engineering focus areas.
-- **Education & Qualifications:** Timeline covering B.Tech in Computer Science & Engineering at JB Institute of Engineering and Technology (2022–2026), Intermediate (MPC) at Narayana Junior College, and SSC at Gyana Bharathi High School.
+- **Education & Qualifications:** Timeline covering B.Tech in Artificial Intelligence & Machine Learning (AI & ML) at JB Institute of Engineering and Technology (2022–2026), Intermediate (MPC) at Narayana Junior College, and SSC at Gyana Bharathi High School.
 - **Featured Projects:** Filterable project grid (`All`, `AI & Machine Learning`, `Deep Learning`, `Web App`) covering:
   - AI-Powered Smart Recruitment System
   - Weather Prediction System using LSTM
