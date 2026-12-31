@@ -5,6 +5,9 @@ A dark-themed, responsive developer portfolio website showcasing projects, educa
 - **Live Website:** [https://elikantecharan.github.io/portfolio/](https://elikantecharan.github.io/portfolio/)
 - **Cinematic Edition:** [https://elikantecharan.github.io/cinematic-portfolio/](https://elikantecharan.github.io/cinematic-portfolio/)
 
+
+![Developer Portfolio Screenshot](docs/screenshot.png)
+
 ---
 
 ## Sections & Features
